@@ -2,7 +2,7 @@ Welcome to the Winter-Fractals-CG-Project wiki!
 This project was originally part of a group one for the CS 4053/5053 Computer Graphics course at the University of Oklahoma. The project was split into two phases: a colorful summer phase, and a starker winter phase. My responsibility was the latter.
 
 ![The two scenes for the project. The right half fell under my purview.](https://i.imgur.com/JIRaPsh.png)
-The two scenes for the project. The right half fell under my purview.
+<p align="center">The two scenes for the project. The right half fell under my purview.</p>
 
 The winter scene consists of several components. It was implemented using (along with some object-oriented techniques) a variety of different types of fractals; specifically, an iterated function system for the tree and Koch snowflakes and a variation on n-flakes for the snowflakes themselves
 The tree itself consists of an iterated function system repeatedly transforming a point and adding it to an ArrayList<Vec2>.  Mathematically, given a complete metric space (a Cauchy space), an IFS is a (finite) set of contractions on that metric space. Specifically, in this case the complete metric space being used is roughly the unit square 

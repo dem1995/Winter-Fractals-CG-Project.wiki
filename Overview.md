@@ -1,4 +1,4 @@
-This project was originally part of a group one for the CS 4053/5053 Computer Graphics course at the University of Oklahoma. The project was split into two phases: a colorful summer phase, and a starker winter phase. My responsibility was the latter.
+This project was originally part of a group one for the 2018 CS 4053/5053 Computer Graphics course at the University of Oklahoma. The project was split into two phases: a colorful summer phase, and a starker winter phase. My responsibility was the latter.
 
 ![The two scenes for the project. The right half fell under my purview.](https://i.imgur.com/JIRaPsh.png)
 <p align="center">The two scenes for the project. The right half fell under my purview.</p>
